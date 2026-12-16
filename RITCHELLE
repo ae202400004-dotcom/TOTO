@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Digital Land Records and Mapping Awareness</title>
+<meta name="claude:search" content="An awareness website about digital land records and mapping. It explains what digital land information systems are, their objectives and benefits, and sample awareness activities. Green, clean landing page with a hero banner, cards, an activities list and a closing message. Similar to an advocacy or campaign page for land administration, GIS and cadastral mapping.">
+<style>
+:root{
+  --bg:#f4f7f5; --text:#263238; --card:#ffffff; --accent:#176b55; --dark:#123d35;
+  --darker:#092b25; --mint:#a8e6cf; --alt:#e4f1eb; --nav:#d9f2e6;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0f1a17; --text:#dce8e3; --card:#17262f; --accent:#7fd6b6; --alt:#13221e;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0f1a17; --text:#dce8e3; --card:#17262f; --accent:#7fd6b6; --alt:#13221e;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);line-height:1.7}
+header{background:var(--dark);color:#fff;padding:20px 10%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header h2{color:var(--mint)}
+nav a{color:var(--nav);text-decoration:none;margin:0 10px;font-size:14px}
+nav a:hover{color:var(--mint);text-decoration:underline}
+.hero{background:linear-gradient(135deg,#0a2d26 0%,#176b55 100%);color:#fff;text-align:center;padding:110px 20px}
+.hero h1{font-size:42px;margin-bottom:15px}
+.hero p{max-width:750px;margin:auto;font-size:18px}
+.hero button{margin-top:25px;padding:13px 28px;border:none;border-radius:5px;background:var(--mint);color:var(--dark);font-weight:bold;cursor:pointer}
+section{padding:65px 10%}
+section h2{text-align:center;color:var(--accent);margin-bottom:25px;font-size:30px}
+.intro{max-width:900px;margin:auto;text-align:center}
+.intro p+p{margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
+.card{background:var(--card);padding:25px;border-radius:10px;box-shadow:0 3px 12px rgba(0,0,0,.08);transition:.3s}
+.card:hover{transform:translateY(-5px)}
+.card h3{color:var(--accent);margin-bottom:12px}
+.icon{font-size:35px;margin-bottom:10px}
+.activities{background:var(--alt)}
+.activities ul{max-width:800px;margin:auto;padding-left:25px}
+.activities li{margin-bottom:15px}
+.message{background:var(--dark);color:#fff;text-align:center;padding:70px 20px}
+.message h2{color:var(--mint)}
+.message p{max-width:750px;margin:auto}
+footer{background:var(--darker);color:#fff;text-align:center;padding:22px;font-size:14px}
+@media (max-width:600px){
+  header{justify-content:center}
+  nav{text-align:center}
+  nav a{display:inline-block;margin:5px}
+  .hero h1{font-size:30px}
+  section{padding:45px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>GEO LAND</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#objectives">Objectives</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#activities">Activities</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Digital Land Records and Mapping Awareness</h1>
+  <p>Promoting accessible, organized, and secure digital land information systems for a more transparent, efficient, and responsible land administration.</p>
+  <button onclick="document.getElementById('about').scrollIntoView()">Learn More</button>
+</div>
+
+<section id="about">
+  <h2>About Our Advocacy</h2>
+  <div class="intro">
+    <p>In today’s Information Technology era, digital transformation plays an important role in improving how land information is collected, stored, managed, and accessed.</p>
+    <p>Digital land records and mapping replace scattered paper files with organized, searchable, and map-based data, helping communities, landowners, and government offices work with accurate and up-to-date information.</p>
+  </div>
+</section>
+
+<section id="objectives">
+  <h2>Our Objectives</h2>
+  <div class="cards">
+    <div class="card"><div class="icon">📢</div><h3>Raise Awareness</h3><p>Help the public understand what digital land records are and why they matter.</p></div>
+    <div class="card"><div class="icon">🗺️</div><h3>Promote Mapping</h3><p>Encourage the use of digital maps and geospatial tools to show land boundaries clearly.</p></div>
+    <div class="card"><div class="icon">🔒</div><h3>Protect Records</h3><p>Support secure storage and backup so important land documents are not lost or damaged.</p></div>
+    <div class="card"><div class="icon">🤝</div><h3>Build Trust</h3><p>Encourage transparent processes that make land information easier to verify.</p></div>
+  </div>
+</section>
+
+<section id="benefits" style="background:var(--alt)">
+  <h2>Benefits of Digital Land Records</h2>
+  <div class="cards">
+    <div class="card"><div class="icon">⚡</div><h3>Faster Service</h3><p>Records can be searched and retrieved in minutes instead of days.</p></div>
+    <div class="card"><div class="icon">✅</div><h3>Accuracy</h3><p>Standardized digital data reduces errors and duplicate entries.</p></div>
+    <div class="card"><div class="icon">⚖️</div><h3>Fewer Disputes</h3><p>Clear maps and verified records help prevent boundary conflicts.</p></div>
+    <div class="card"><div class="icon">🌱</div><h3>Better Planning</h3><p>Reliable data supports farming, development, and disaster preparedness.</p></div>
+  </div>
+</section>
+
+<section class="activities" id="activities" style="background:var(--bg)">
+  <h2>Awareness Activities</h2>
+  <ul>
+    <li><strong>Community forums:</strong> open discussions explaining how digital land records work.</li>
+    <li><strong>Mapping demonstrations:</strong> hands-on sessions showing how to read and use digital maps.</li>
+    <li><strong>Information campaigns:</strong> posters, social media posts, and flyers about land record safety.</li>
+    <li><strong>School and youth programs:</strong> introducing students to GIS and responsible land use.</li>
+    <li><strong>Help desks:</strong> guidance for landowners on checking and updating their records.</li>
+  </ul>
+</section>
+
+<div class="message">
+  <h2>Know Your Land, Protect Your Future</h2>
+  <p>Accurate, accessible land information benefits everyone. Together, we can build a more transparent and organized land administration system for the next generation.</p>
+</div>
+
+<footer>
+  &copy; 2026 GEO LAND &bull; Digital Land Records and Mapping Awareness
+</footer>
+
+</body>
+</html>
